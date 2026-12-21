@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Senior DevSecOps & Site Reliability Engineer · Cloud Security Lead · Educator · Maker
+subtitle: Senior DevSecOps, MLOps & Site Reliability Engineer · Cloud Security Lead · Educator · Maker
 
 profile:
   align: right
@@ -26,7 +26,9 @@ latest_posts:
   limit: 3
 ---
 
-I've spent fifteen years solving complex technology problems at the intersection of development, operations and security. I started with on-premises Windows and Linux servers, learning systems the hard way one configuration at a time, and grew with the industry as it moved to the cloud.
+I make cloud platforms secure, reliable and cheaper to run, without slowing developers down.
+
+I've spent more than fifteen years solving complex technology problems at the intersection of development, operations and security. I started with on-premises Windows and Linux servers, learning systems the hard way one configuration at a time, and grew with the industry as it moved to the cloud.
 
 Along the way I found my real focus: proving that security and speed are not opposites. Too many organizations treat them as a trade-off, slowing teams down in the name of protection. I've spent my career showing the opposite is true: when security is built into the pipeline rather than bolted on at the end, it makes engineering faster, not slower.
 
@@ -41,5 +43,20 @@ Outside work, I teach. Every second Saturday I run a cybersecurity class in the 
 I'm a native English speaker from Australia with conversational Spanish and elementary Japanese, and I've called Mexico home for thirteen years. I've worked with and led teams across three continents, and I've learned that the best technical solutions come from listening first.
 
 I'm driven to leave organizations and people better than I found them. Technology is the tool. Human potential is the outcome.
+
+## How I work
+
+- **Security as code.** Guardrails live in pipelines and Terraform, not in documents.
+- **Automate everything worth repeating.**
+- **Measure what matters.** SLOs, error budgets, MTTR and cost.
+
+## What I bring
+
+- CI/CD with security gates from commit to production: SAST, DAST, secrets and container scanning
+- Infrastructure as code and policy as code on Azure, AWS and GCP
+- SRE practice: observability, incident response, blue-green and zero-downtime releases
+- Identity, endpoint and Microsoft 365 security: Entra ID, Conditional Access, Defender, Intune and DLP
+- Threat modeling, vulnerability management and penetration testing
+- Secure AI adoption: sandboxing, data governance and LLM risk
 
 <p class="mt-4"><a class="btn btn-sm z-depth-0" role="button" href="{{ '/cv/' | relative_url }}">View my CV</a> <a class="btn btn-sm z-depth-0" role="button" href="{{ '/assets/pdf/Benjamin_McCulloch_Resume.pdf' | relative_url }}" target="_blank">Download resume (PDF)</a></p>

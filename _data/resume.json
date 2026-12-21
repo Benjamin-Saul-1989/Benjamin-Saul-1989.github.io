@@ -1,10 +1,10 @@
 {
   "basics": {
     "name": "Benjamin Saul McCulloch",
-    "label": "Senior DevSecOps & Site Reliability Engineer · Cloud Security Lead",
+    "label": "Senior DevSecOps, MLOps & Site Reliability Engineer · Cloud Security Lead",
     "email": "benjaminsaulmcculloch@gmail.com",
     "url": "https://saulmcculloch.dev",
-    "summary": "Senior DevSecOps, SRE and cloud security engineer with 15+ years of experience making Azure, AWS and GCP platforms secure, reliable and cheaper to run. I work across the whole stack, from the network and the identity layer up through CI/CD, Kubernetes, observability and incident response, and I am happiest when I am automating away the repetitive work that slows teams down.\n\nAt Wolters Kluwer SureTax, a cloud tax engine processing millions of calculations a day, I cut mean time to recovery by 65% and mean time to remediation by 70%, and reduced Azure costs by 30% and then a further 25%. At AvidXchange I led enterprise monitoring that took recurring service failures from roughly one every three days to a handful a year. At Avertium I traced a live holiday intrusion to its entry point across 12 sites so the team could evict the attackers.\n\nToday I lead Cyber Security, Technical Accounts and DevOps at Salvo Software, a multi-country engineering company, where I run the AI program for 50 developers, own CI/CD and security for three development teams (cutting the time between versions from 30 days to 10), and handle every security incident. I also freelance as a security consultant and volunteer as a cybersecurity and self-hosting instructor in Mexico City. Native English speaker (Australian), conversational Spanish, based in Mexico for 13 years.",
+    "summary": "Senior DevSecOps, MLOps, SRE and cloud security engineer with 15+ years of experience making Azure, AWS and GCP platforms secure, reliable and cheaper to run. I work across the whole stack, from the network and the identity layer up through CI/CD, Kubernetes, observability and incident response, and I am happiest when I am automating away the repetitive work that slows teams down.\n\nAt Wolters Kluwer SureTax, a cloud tax engine processing millions of calculations a day, I cut mean time to recovery by 65% and mean time to remediation by 70%, and reduced Azure costs by 30% and then a further 25%. At AvidXchange I led enterprise monitoring that took recurring service failures from roughly one every three days to a handful a year. At Avertium I traced a live holiday intrusion to its entry point across 12 sites so the team could evict the attackers.\n\nToday I lead Cyber Security, Technical Accounts and DevOps at Salvo Software, a multi-country engineering company, where I run the AI program for 50 developers, own CI/CD and security for three development teams (cutting the time between versions from 30 days to 10), and handle every security incident. I also freelance as a security consultant and volunteer as a cybersecurity and self-hosting instructor in Mexico City. Native English speaker (Australian), conversational Spanish, based in Mexico for 13 years.",
     "location": {
       "city": "Mexico City",
       "region": "Mexico (remote)"
@@ -25,7 +25,7 @@
   "work": [
     {
       "name": "Salvo Software",
-      "position": "Lead of Cyber Security, Technical Accounts & DevOps",
+      "position": "Lead of Cyber Security, Technical Support & DevOps",
       "location": "Remote",
       "startDate": "2026-04-01",
       "summary": "Salvo's teams in Mexico, the USA and India were building code locally, with security spread across Microsoft 365, Google Workspace, Azure, AWS and GCP. I joined to own DevOps and security and was promoted within months to lead Cyber Security, Technical Accounts and DevOps.",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Affila Technology",
-      "position": "Cyber Security Specialist (Freelance)",
+      "position": "Senior Cyber Security Specialist (Freelance)",
       "location": "Remote",
       "startDate": "2025-03-01",
       "summary": "Clients running hybrid Azure, AWS, GCP and on-prem environments need to find and fix weaknesses before attackers do. Across about five engagements I lead their assessments, remediation and security roadmaps.",
@@ -137,7 +137,7 @@
     {
       "name": "WSAudiology",
       "position": "DevOps Engineer",
-      "startDate": "2021-01-01",
+      "startDate": "2021-03-01",
       "endDate": "2021-04-01",
       "highlights": [
         "Technologies: Jenkins, Ansible, RHEL, Node.js, MySQL, PostgreSQL, Bitbucket, Prometheus, Nagios, shell scripting"
@@ -147,8 +147,8 @@
     {
       "name": "iTexico",
       "position": "Software Specialist / DevOps Engineer",
-      "startDate": "2020-01-01",
-      "endDate": "2021-01-01",
+      "startDate": "2020-09-01",
+      "endDate": "2021-03-01",
       "highlights": [
         "Technologies: TeamCity, Octopus Deploy, IIS, SQL Server, Azure Logic Apps, Log Analytics, Bitbucket"
       ],
@@ -157,8 +157,8 @@
     {
       "name": "Muttual",
       "position": "DevOps Specialist",
-      "startDate": "2019-01-01",
-      "endDate": "2020-01-01",
+      "startDate": "2019-07-01",
+      "endDate": "2020-09-01",
       "highlights": [
         "Technologies: ASP.NET, C#, SQL Server, Windows Server, IIS"
       ],
@@ -167,8 +167,8 @@
     {
       "name": "EPAM Systems (for Google)",
       "position": "G Suite & GCP Support Specialist",
-      "startDate": "2018-01-01",
-      "endDate": "2019-01-01",
+      "startDate": "2018-08-01",
+      "endDate": "2019-07-01",
       "highlights": [
         "Technologies: Google Workspace Admin Console, Google Cloud Platform (Compute Engine, IAM)"
       ],
@@ -190,8 +190,9 @@
       "organization": "Enable the Future",
       "name": "Enable the Future",
       "position": "Volunteer Maker: 3D-Printed Prosthetics",
+      "startDate": "2018-11-01",
       "highlights": [
-        "3D-print prosthetic hands for children."
+        "3D-print prosthetic hands and arms for children through a global volunteer network that gives kids free, open-source prosthetics."
       ]
     }
   ],
@@ -233,6 +234,41 @@
       "name": "Microsoft Technology Associate (MTA)",
       "issuer": "Microsoft",
       "date": "2012"
+    },
+    {
+      "name": "SQL (Advanced)",
+      "issuer": "HackerRank",
+      "date": "2026"
+    },
+    {
+      "name": "Problem Solving (Intermediate)",
+      "issuer": "HackerRank",
+      "date": "2026"
+    },
+    {
+      "name": "Python (Basic)",
+      "issuer": "HackerRank",
+      "date": "2026"
+    },
+    {
+      "name": "DevSecOps: Building a Secure Continuous Delivery Pipeline",
+      "issuer": "LinkedIn Learning",
+      "date": "2022"
+    },
+    {
+      "name": "DevOps Foundations: DevSecOps",
+      "issuer": "LinkedIn Learning",
+      "date": "2022"
+    },
+    {
+      "name": "DevOps Foundations: Continuous Delivery/Continuous Integration",
+      "issuer": "LinkedIn Learning",
+      "date": "2022"
+    },
+    {
+      "name": "Learning Azure Management Tools",
+      "issuer": "LinkedIn Learning",
+      "date": "2022"
     }
   ],
   "skills": [
@@ -515,7 +551,7 @@
     },
     {
       "name": "Linux Sync",
-      "summary": "Peer-to-peer Linux system sync with a GTK GUI, mDNS discovery, QR-code pairing and SSH transport; built in under a day. (open source)",
+      "summary": "Peer-to-peer Linux system sync in Python with a GTK GUI, background daemon, mDNS discovery, QR-code pairing and SSH transport. Syncs packages across distros, Flatpak apps, the home directory, /etc and GNOME settings; built in under a day. (open source)",
       "url": "https://github.com/Benjamin-Saul-1989/Linux-Sync"
     },
     {
